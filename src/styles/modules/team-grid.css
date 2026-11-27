@@ -1,0 +1,57 @@
+.m-team-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(var(--space-3), 2.5vw, var(--space-5));
+  padding: 0;
+  margin-block-start: clamp(var(--space-5), 5vw, var(--space-7));
+  list-style: none;
+}
+
+.m-team-grid__social-card {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  min-block-size: 15rem;
+  padding: var(--space-4);
+  background: var(--color-brand);
+  border-radius: var(--radius-2);
+}
+
+.m-team-card {
+  min-inline-size: 0;
+}
+
+.m-team-card__image {
+  inline-size: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: var(--radius-2);
+  box-shadow: var(--shadow-card);
+}
+
+.m-team-card__name {
+  margin-block: var(--space-3) var(--space-1);
+  font-size: var(--step-1);
+  line-height: 1.2;
+}
+
+.m-team-card__role {
+  color: var(--color-ink-muted);
+  font-size: var(--step--1);
+}
+
+@media (width <= 62rem) {
+  .m-team-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (width <= 34rem) {
+  .m-team-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .m-team-grid__social-card {
+    min-block-size: 10rem;
+  }
+}

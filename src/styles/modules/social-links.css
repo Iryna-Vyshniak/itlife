@@ -1,0 +1,27 @@
+.m-social-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-2);
+  list-style: none;
+}
+
+.m-social-links__link {
+  display: grid;
+  place-items: center;
+  inline-size: 2.75rem;
+  aspect-ratio: 1;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-1);
+}
+
+.m-social-links__icon {
+  inline-size: 1.125rem;
+  block-size: 1.125rem;
+  object-fit: contain;
+}
+
+.m-social-links--tile .m-social-links__link {
+  border-color: rgb(255 255 255 / 36%);
+  background: rgb(255 255 255 / 16%);
+}

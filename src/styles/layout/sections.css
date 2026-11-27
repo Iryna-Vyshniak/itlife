@@ -1,0 +1,7 @@
+.l-section {
+  padding-block: clamp(var(--space-6), 8vw, 6.5rem);
+}
+
+.l-section--team {
+  background: linear-gradient(180deg, var(--color-surface) 0%, var(--color-surface-subtle) 100%);
+}

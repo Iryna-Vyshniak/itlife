@@ -1,0 +1,20 @@
+.m-brand {
+  display: inline-flex;
+  gap: var(--space-2);
+  align-items: center;
+  color: var(--color-ink);
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+}
+
+.m-brand__mark {
+  inline-size: 2.125rem;
+  block-size: 2.125rem;
+  object-fit: contain;
+}
+
+.m-brand--compact .m-brand__mark {
+  inline-size: 2.625rem;
+  block-size: 2.625rem;
+}
