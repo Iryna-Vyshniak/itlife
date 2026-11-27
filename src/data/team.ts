@@ -1,13 +1,15 @@
 import type { SocialLink, TeamMember } from '../types/team';
 
 export const primaryNavigation = [
-  { label: 'Home', href: '#top' },
-  { label: 'About', href: '#about', isCurrent: true },
+  { label: 'Home', href: '#top',  isCurrent: true },
+  { label: 'Services', href: '#services' },
+  { label: 'About', href: '#about' },
   { label: 'Contacts', href: '#contacts' },
 ] as const;
 
 export const teamMembers: readonly TeamMember[] = [
-  { id: 'john-hanson', name: 'John Hanson', role: 'Lead designer', image: '/images/person-3.png' },
+  { id: 'john-hanson', name: 'John Hanson', role: 'Lead designer', image: '/images/person-4.jpg' },
+  { id: 'alex-cutter', name: 'Alex Cutter', role: 'Developer', image: '/images/person-3.png' },
   { id: 'elena-simpson', name: 'Elena Simpson', role: 'Artist', image: '/images/person-2.png' },
   { id: 'lily-allen', name: 'Lily Allen', role: 'Graphic designer', image: '/images/person-1.png' },
 ];
