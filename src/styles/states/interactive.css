@@ -1,0 +1,26 @@
+@media (hover: hover) {
+  .m-button--outline:hover {
+    color: var(--color-on-brand);
+    background: var(--color-brand-strong);
+  }
+
+  .m-nav__link:hover {
+    color: var(--color-brand-strong);
+  }
+
+  .m-social-links__link:hover {
+    border-color: var(--color-brand-strong);
+    background: var(--color-surface-subtle);
+  }
+
+  .m-social-links--tile .m-social-links__link:hover {
+    border-color: var(--color-on-brand);
+    background: rgb(255 255 255 / 32%);
+  }
+}
+
+.m-button,
+.m-nav__link,
+.m-social-links__link {
+  transition: color 160ms ease, background-color 160ms ease, border-color 160ms ease;
+}
