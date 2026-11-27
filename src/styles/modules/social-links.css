@@ -2,26 +2,38 @@
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: var(--space-2);
+  gap: var(--space-xs);
+  padding: 0;
+  margin: 0;
   list-style: none;
 }
 
+.m-social-links--footer {
+  gap: var(--space-1);
+}
+
 .m-social-links__link {
-  display: grid;
-  place-items: center;
-  inline-size: 2.75rem;
-  aspect-ratio: 1;
-  border: 1px solid var(--color-line);
-  border-radius: var(--radius-1);
+  position: relative;
+  display: block;
+  inline-size: 2.625rem; /* 42px */
+  block-size: 2.625rem;
+  cursor: pointer;
 }
 
 .m-social-links__icon {
-  inline-size: 1.125rem;
-  block-size: 1.125rem;
+  position: absolute;
+  inset: 0;
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
   object-fit: contain;
+  pointer-events: none;
 }
 
-.m-social-links--tile .m-social-links__link {
-  border-color: rgb(255 255 255 / 36%);
-  background: rgb(255 255 255 / 16%);
+.m-social-links__icon--default {
+  opacity: 1;
+}
+
+.m-social-links__icon--active {
+  opacity: 0;
 }

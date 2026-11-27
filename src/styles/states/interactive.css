@@ -1,26 +1,104 @@
+.m-brand,
+.m-button,
+.m-nav__link {
+  transition:
+    color var(--transition-base),
+    background-color var(--transition-base),
+    border-color var(--transition-base),
+    opacity var(--transition-base);
+}
+
+.m-social-links__icon {
+  transition: opacity var(--transition-base);
+}
+
+/* Hover (лише для пристроїв із курсором) */
 @media (hover: hover) {
+  .m-brand:hover {
+    opacity: 0.85;
+  }
+
   .m-button--outline:hover {
+    border-color: var(--color-brand-strong);
+    background-color: var(--color-brand-strong);
     color: var(--color-on-brand);
-    background: var(--color-brand-strong);
   }
 
   .m-nav__link:hover {
     color: var(--color-brand-strong);
   }
 
-  .m-social-links__link:hover {
-    border-color: var(--color-brand-strong);
-    background: var(--color-surface-subtle);
+  .m-social-links__link:hover .m-social-links__icon--default {
+    opacity: 0;
   }
 
-  .m-social-links--tile .m-social-links__link:hover {
-    border-color: var(--color-on-brand);
-    background: rgb(255 255 255 / 32%);
+  .m-social-links__link:hover .m-social-links__icon--active {
+    opacity: 1;
   }
 }
 
-.m-button,
-.m-nav__link,
-.m-social-links__link {
-  transition: color 160ms ease, background-color 160ms ease, border-color 160ms ease;
+/* Focus-visible (Tab-навігація, WCAG 2.2) */
+.m-brand:focus-visible,
+.m-button:focus-visible,
+.m-nav__link:focus-visible,
+.m-social-links--footer .m-social-links__link:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.m-social-links--tile .m-social-links__link:focus-visible {
+  outline: 2px solid var(--color-on-brand);
+  outline-offset: 2px;
+}
+
+.m-nav__link:focus-visible {
+  color: var(--color-brand-strong);
+}
+
+.m-button--outline:focus-visible {
+  border-color: var(--color-brand-strong);
+  background-color: var(--color-brand-strong);
+  color: var(--color-on-brand);
+}
+
+.m-social-links__link:focus-visible .m-social-links__icon--default,
+.m-social-links__link:active .m-social-links__icon--default {
+  opacity: 0;
+}
+
+.m-social-links__link:focus-visible .m-social-links__icon--active,
+.m-social-links__link:active .m-social-links__icon--active {
+  opacity: 1;
+}
+
+/* Active (момент натискання) */
+.m-nav__link:active {
+  color: var(--color-brand);
+}
+
+.m-button--outline:active {
+  border-color: var(--color-brand);
+  background-color: var(--color-brand);
+  color: var(--color-on-brand);
+}
+
+/* Повага до налаштувань зменшення руху */
+@media (prefers-reduced-motion: reduce) {
+  .m-brand,
+  .m-button,
+  .m-nav__link,
+  .m-social-links__icon,
+  .m-team-card__overlay {
+    transition: none;
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .m-brand,
+  .m-button,
+  .m-nav__link,
+  .m-social-links__link,
+  .m-team-card__media {
+    cursor: var(--cursor-pointer);
+  }
 }
